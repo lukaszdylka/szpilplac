@@ -67,8 +67,8 @@
         var span = termsLabel.querySelector("span") || document.createElement("span");
         span.className = "szp-legal-inline";
         span.innerHTML =
-          'Akceptuję <a href="regulamin.html" target="_blank" rel="noopener">Regulamin Szpilplaca</a> ' +
-          'i zapoznałem/am się z <a href="polityka-prywatnosci.html" target="_blank" rel="noopener">Polityką prywatności</a>.';
+          'Akceptuję <a href="/regulamin" target="_blank" rel="noopener">Regulamin Szpilplaca</a> ' +
+          'i zapoznałem/am się z <a href="/polityka-prywatnosci" target="_blank" rel="noopener">Polityką prywatności</a>.';
         if(!span.parentNode)termsLabel.appendChild(span);
       }
     }
@@ -82,7 +82,7 @@
         mspan.className = "szp-legal-inline";
         mspan.innerHTML =
           'Chcę otrzymywać e-mailem informacje o nowościach, promocjach, konkursach i wydarzeniach Familock/Szpilplac. ' +
-          '<a href="mailing.html" target="_blank" rel="noopener">Więcej o mailingu</a>.';
+          '<a href="/mailing" target="_blank" rel="noopener">Więcej o mailingu</a>.';
         if(!mspan.parentNode)marketingLabel.appendChild(mspan);
 
         if(!document.getElementById("szpMarketingLegalNote")){
@@ -123,13 +123,13 @@
     box.id="szpKontoLegalFooter";
     box.className="szp-legal-footer";
     box.innerHTML='<nav>' +
-      '<a href="regulamin.html">Regulamin</a>' +
+      '<a href="/regulamin">Regulamin</a>' +
       '<span>·</span>' +
-      '<a href="polityka-prywatnosci.html">Prywatność</a>' +
+      '<a href="/polityka-prywatnosci">Prywatność</a>' +
       '<span>·</span>' +
-      '<a href="cookies.html">Cookies</a>' +
+      '<a href="/cookies">Cookies</a>' +
       '<span>·</span>' +
-      '<a href="mailing.html">Mailing</a>' +
+      '<a href="/mailing">Mailing</a>' +
       '</nav>';
 
     var footer=document.querySelector("footer");

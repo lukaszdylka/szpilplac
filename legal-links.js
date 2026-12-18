@@ -23,13 +23,13 @@
     box.id="szpLegalLinks";
     box.className="szp-legal-links";
     box.innerHTML='<nav>' +
-      '<a href="regulamin.html">Regulamin</a>' +
+      '<a href="/regulamin">Regulamin</a>' +
       '<span>·</span>' +
-      '<a href="polityka-prywatnosci.html">Prywatność</a>' +
+      '<a href="/polityka-prywatnosci">Prywatność</a>' +
       '<span>·</span>' +
-      '<a href="cookies.html">Cookies</a>' +
+      '<a href="/cookies">Cookies</a>' +
       '<span>·</span>' +
-      '<a href="mailing.html">Mailing</a>' +
+      '<a href="/mailing">Mailing</a>' +
       '</nav>';
 
     var footer=document.querySelector("footer");

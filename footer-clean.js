@@ -43,12 +43,12 @@
 
   var gameLinks = [
     {
-      href:"index.html",
+      href:"/",
       label:"Szpilplac",
       icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.2 12 3.7l8.5 7.5"/><path d="M6 10.2v9.5h12v-9.5"/><path d="M9.5 19.7v-5.5h5v5.5"/></svg>'
     },
     {
-      href:"ranking.html",
+      href:"/ranking",
       label:"Ranking",
       icon:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v4.5a5 5 0 0 1-10 0V4Z"/><path d="M7 6H4.5a2.5 2.5 0 0 0 2.8 3.7"/><path d="M17 6h2.5a2.5 2.5 0 0 1-2.8 3.7"/></svg>'
     },
@@ -60,10 +60,10 @@
   ];
 
   var legalLinks = [
-    {href:"regulamin.html", label:"Regulamin"},
-    {href:"polityka-prywatnosci.html", label:"Prywatność"},
-    {href:"cookies.html", label:"Cookies"},
-    {href:"mailing.html", label:"Mailing"}
+    {href:"/regulamin", label:"Regulamin"},
+    {href:"/polityka-prywatnosci", label:"Prywatność"},
+    {href:"/cookies", label:"Cookies"},
+    {href:"/mailing", label:"Mailing"}
   ];
 
   function injectStyle(){

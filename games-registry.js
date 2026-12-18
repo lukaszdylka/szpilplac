@@ -5,7 +5,7 @@
   var VERSION=window.SZP_BUILD_ID||"2026.09.22.3";
   var games=[
     {
-      id:"slowko",aliases:["slowko"],title:"Słōwko",href:"slowko.html",
+      id:"slowko",aliases:["slowko"],title:"Słōwko",href:"/slowko",
       cadence:["daily"],kind:"main",active:true,
       description:"Odgadnij śląskie słowo dnia w sześciu próbach."
     },
@@ -15,7 +15,7 @@
       description:"Znajdź cztery ukryte grupy śląskich słów i skojarzeń."
     },
     {
-      id:"klodka",aliases:["klodka"],title:"Kłōdka",href:"klodka.html",
+      id:"klodka",aliases:["klodka"],title:"Kłōdka",href:"/klodka",
       cadence:["daily"],kind:"main",active:true,
       description:"Odgadnij czterocyfrowy kod, korzystając z informacji po każdej próbie."
     },

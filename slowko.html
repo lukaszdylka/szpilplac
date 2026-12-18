@@ -381,13 +381,13 @@ footer a{color:var(--green);font-weight:600}
 <body>
 <header>
   <div class="topbar">
-    <a class="back" href="index.html">← Szpilplac</a>
+    <a class="back" href="/">← Szpilplac</a>
     <div class="controls">
-      <div class="lang-tog" role="group">
+      <div class="lang-tog" role="group" aria-label="Język">
         <button id="lPl" class="on">PL</button>
         <button id="lSzl">ŚL</button>
       </div>
-      <button class="icon-btn" id="themeBtn">
+      <button class="icon-btn" id="themeBtn" title="Zmień motyw" aria-label="Zmień motyw">
         <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="8" cy="8" r="3.5"/><line x1="8" y1=".5" x2="8" y2="2.5"/><line x1="8" y1="13.5" x2="8" y2="15.5"/><line x1=".5" y1="8" x2="2.5" y2="8"/><line x1="13.5" y1="8" x2="15.5" y2="8"/><line x1="2.57" y1="2.57" x2="3.99" y2="3.99"/><line x1="12.01" y1="12.01" x2="13.43" y2="13.43"/><line x1="13.43" y1="2.57" x2="12.01" y2="3.99"/><line x1="3.99" y1="12.01" x2="2.57" y2="13.43"/></svg>
       </button>
       <button class="icon-btn" id="helpBtn" title="Jak grać">
@@ -421,6 +421,7 @@ footer a{color:var(--green);font-weight:600}
 </header>
 
 <main>
+  <h1 class="game-accessible-heading" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Słōwko</h1>
   <div class="board" id="board"></div>
   <div class="cat-bar" id="catBar" style="display:none"></div>
   <div class="hint-bar" id="hintBar" style="display:none"></div>
@@ -431,7 +432,7 @@ footer a{color:var(--green);font-weight:600}
 </main>
 
 <footer>
-  <a href="https://www.familock.pl" target="_blank" rel="noopener">familock.pl</a> ·
+  <a href="https://familock.pl" target="_blank" rel="noopener">familock.pl</a> ·
   escape room <b>Starzik</b>, Świyntochłowice
 </footer>
 
@@ -1175,7 +1176,7 @@ function share(){
   var txt="Słōwko #"+(shareDay+1)+" "+score+"/"+max+
     "\nSzpilplac · Familock\n"+
     lines.join("\n")+
-    "\nhttps://szpilplac.familock.pl/slowko.html";
+    "\nhttps://szpilplac.familock.pl/slowko";
   copyTxt(txt);
 }
 function copyTxt(txt){

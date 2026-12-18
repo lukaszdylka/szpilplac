@@ -20,7 +20,7 @@
     return isNested() ? "../" : "";
   }
   function isNewsPage(){
-    return /(^|\/)nowosci\.html$/.test(location.pathname);
+    return /(^|\/)nowosci(?:\.html)?$/.test(location.pathname);
   }
   function iconSvg(type){
     var svgs = {
@@ -49,8 +49,8 @@
       ".site-footer .footer-legal{display:flex!important;justify-content:center;gap:7px;flex-wrap:wrap;margin-top:12px;color:var(--ink2,#9a907a);font-size:11px;line-height:1.6;opacity:.95}",
       ".site-footer .footer-legal a{display:inline!important;visibility:visible!important;opacity:1!important;color:var(--green,#4a7a56)!important;font-size:inherit!important;font-weight:900!important;text-decoration:none!important}",
       ".site-footer .footer-legal a:hover{color:var(--gold,#d4a04a)!important;text-decoration:underline!important}",
-      ".site-footer .footer-legal #footerCookies,.site-footer .footer-legal a[href$='cookies.html']{display:inline!important;visibility:visible!important;opacity:1!important;color:var(--green,#4a7a56)!important;font-size:inherit!important}",
-      ".site-footer .footer-legal #footerCookies:empty::before,.site-footer .footer-legal a[href$='cookies.html']:empty::before{content:'Cookies'}",
+      ".site-footer .footer-legal #footerCookies,.site-footer .footer-legal a[href$='/cookies'],.site-footer .footer-legal a[href$='cookies.html']{display:inline!important;visibility:visible!important;opacity:1!important;color:var(--green,#4a7a56)!important;font-size:inherit!important}",
+      ".site-footer .footer-legal #footerCookies:empty::before,.site-footer .footer-legal a[href$='/cookies']:empty::before,.site-footer .footer-legal a[href$='cookies.html']:empty::before{content:'Cookies'}",
       ".site-footer .footer-nav{display:none!important}",
       ".site-footer .footer-legal + .footer-legal{display:none!important}"
     ].join("\n");
@@ -60,13 +60,13 @@
     var p = prefix();
     return ''+
       '<div class="footer-legal" data-footer-legal="v131">'+
-        '<a href="'+p+'regulamin.html" id="footerTerms">Regulamin</a>'+
+        '<a href="/regulamin" id="footerTerms">Regulamin</a>'+
         '<span aria-hidden="true">·</span>'+
-        '<a href="'+p+'polityka-prywatnosci.html" id="footerPrivacy">Prywatność</a>'+
+        '<a href="/polityka-prywatnosci" id="footerPrivacy">Prywatność</a>'+
         '<span aria-hidden="true">·</span>'+
-        '<a href="'+p+'cookies.html" id="footerCookies">Cookies</a>'+
+        '<a href="/cookies" id="footerCookies">Cookies</a>'+
         '<span aria-hidden="true">·</span>'+
-        '<a href="'+p+'mailing.html" id="footerMailing">Mailing</a>'+
+        '<a href="/mailing" id="footerMailing">Mailing</a>'+
       '</div>';
   }
   function buildFooter(){
@@ -74,7 +74,7 @@
     var news = "";
     if(!isNewsPage()){
       news =
-        '<a class="footer-news-btn" href="'+p+'nowosci.html" aria-label="Zobacz nowości w Szpilplacu">'+
+        '<a class="footer-news-btn" href="/nowosci" aria-label="Zobacz nowości w Szpilplacu">'+
           iconSvg("news")+
           '<span>Co nowego?</span>'+
         '</a>';
@@ -86,7 +86,7 @@
       news+
       '<div class="footer-icons" aria-label="Familock w social mediach">'+
         '<a href="https://dylka.pl" target="_blank" rel="noopener" aria-label="Łukasz Dyłka">'+iconSvg("person")+'</a>'+
-        '<a href="https://www.familock.pl" target="_blank" rel="noopener" aria-label="Familock">'+iconSvg("home")+'</a>'+
+        '<a href="https://familock.pl" target="_blank" rel="noopener" aria-label="Familock">'+iconSvg("home")+'</a>'+
         '<a href="https://www.facebook.com/escaperoomfamilock" target="_blank" rel="noopener" aria-label="Fanpage">'+iconSvg("fb")+'</a>'+
         '<a href="https://www.instagram.com/familock.escaperoom/" target="_blank" rel="noopener" aria-label="Instagram">'+iconSvg("instagram")+'</a>'+
         '<a href="https://www.facebook.com/groups/mieszkancy.familoka" target="_blank" rel="noopener" aria-label="Wspólnota Familoka">'+iconSvg("group")+'</a>'+
@@ -100,7 +100,7 @@
     repairing = true;
     try{
       var legal = footer.querySelector(".footer-legal");
-      var cookies = legal && (legal.querySelector("#footerCookies") || legal.querySelector('a[href$="cookies.html"]'));
+      var cookies = legal && (legal.querySelector("#footerCookies") || legal.querySelector('a[href$="/cookies"], a[href$="cookies.html"]'));
       var correctCount = legal ? legal.querySelectorAll("a").length === 4 : false;
       if(!legal || !cookies || !correctCount){
         if(legal)legal.outerHTML = buildLegal();

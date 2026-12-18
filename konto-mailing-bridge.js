@@ -57,7 +57,7 @@
     box.innerHTML=
       '<h3>Mailing Familock/Szpilplac</h3>'+
       '<p>Możesz dobrowolnie zgodzić się na e-maile o nowościach, promocjach, konkursach i wydarzeniach. Konto działa również bez tej zgody.</p>'+
-      '<label><input type="checkbox" id="szpMarketingConsent"> <span>Chcę otrzymywać e-mailem informacje o nowościach, promocjach, konkursach i wydarzeniach Familock/Szpilplac. <a href="mailing.html" target="_blank" rel="noopener">Więcej o mailingu</a>.</span></label>'+
+      '<label><input type="checkbox" id="szpMarketingConsent"> <span>Chcę otrzymywać e-mailem informacje o nowościach, promocjach, konkursach i wydarzeniach Familock/Szpilplac. <a href="/mailing" target="_blank" rel="noopener">Więcej o mailingu</a>.</span></label>'+
       '<div class="szp-mailing-actions">'+
       '<button class="btn secondary" type="button" id="szpSaveMarketing">Zapisz zgodę</button>'+
       '<span class="szp-mailing-msg" id="szpMailingMsg"></span>'+

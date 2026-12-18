@@ -80,7 +80,7 @@
             '<li><span class="szp-welcome-mark">4</span><div><b>Prywatność</b><span>Ranking nie pokazuje adresu e-mail, prywatnych danych ani rozwiązań zagadek.</span></div></li>'+
           '</ul>'+
           '<div class="szp-welcome-actions">'+
-            '<a class="szp-welcome-more" href="nowosci.html" id="szpWelcomeMore">Zobacz nowości</a>'+
+            '<a class="szp-welcome-more" href="/nowosci" id="szpWelcomeMore">Zobacz nowości</a>'+
             '<button class="szp-welcome-ok" type="button" id="szpWelcomeOk">Przeczytałem</button>'+
           '</div>'+
         '</div>'+

@@ -207,7 +207,7 @@ footer a{color:var(--green);font-weight:600}
 <body>
 <header>
   <div class="topbar">
-    <a class="back" href="index.html">← Szpilplac</a>
+    <a class="back" href="/">← Szpilplac</a>
     <div class="controls">
       <div class="lang-tog" role="group" aria-label="Język">
         <button id="lPl" class="on">PL</button>
@@ -235,13 +235,13 @@ footer a{color:var(--green);font-weight:600}
   </div>
 </header>
 <main>
-  <div class="title-row"><div class="title" id="title">Kłōdka</div><div class="pno" id="pno"></div></div>
+  <div class="title-row"><h1 class="title" id="title" style="margin:0;font-weight:inherit">Kłōdka</h1><div class="pno" id="pno"></div></div>
   <div class="tagline" id="tagline"></div>
   <div class="toast" id="toast"></div>
   <div class="board" id="board"></div>
   <div class="pad" id="pad"></div>
 </main>
-<footer><div id="footLine"></div><div><a href="https://www.familock.pl" target="_blank" rel="noopener">familock.pl</a></div></footer>
+<footer><div id="footLine"></div><div><a href="https://familock.pl" target="_blank" rel="noopener">familock.pl</a></div></footer>
 <div class="scrim" id="scrim"><div class="modal" id="modal" role="dialog" aria-modal="true"></div></div>
 <div class="cal-scrim" id="calScrim">
   <div class="cal-box" id="calBox">
@@ -539,7 +539,7 @@ function countdownForMode(){return countdown();}
 function resultEmoji(entry,c){var st=entry.states&&entry.states[c];if(st==="correct")return "🟩";if(st==="present")return "🟨";return "⬛";}
 function buildShareText(mode,idx,g){
   var won=g&&g.status==="won",tries=(g&&g.guesses?g.guesses.length:0)||MAX_TRIES,score=won?tries+"/"+MAX_TRIES:"X/"+MAX_TRIES,lines=["Kłōdka #"+idx+" "+score,"Szpilplac · Familock"];
-  (g.guesses||[]).forEach(function(entry){var row="";for(var c=0;c<LEN;c++)row+=resultEmoji(entry,c);lines.push(row);});lines.push("https://szpilplac.familock.pl/klodka.html");return lines.join("\n");
+  (g.guesses||[]).forEach(function(entry){var row="";for(var c=0;c<LEN;c++)row+=resultEmoji(entry,c);lines.push(row);});lines.push("https://szpilplac.familock.pl/klodka");return lines.join("\n");
 }
 function fallbackCopy(text){var ta=document.createElement("textarea");ta.value=text;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.top="-1000px";document.body.appendChild(ta);ta.focus();ta.select();var ok=false;try{ok=document.execCommand("copy");}catch(e){}document.body.removeChild(ta);return ok;}
 function copyShareText(text,onDone,onFail){if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).then(onDone).catch(function(){if(fallbackCopy(text))onDone();else onFail();});else if(fallbackCopy(text))onDone();else onFail();}

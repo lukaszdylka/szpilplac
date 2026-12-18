@@ -586,11 +586,11 @@
         '</label>'+
         '<label class="szp-auth-check">'+
           '<input id="szpRegTerms" type="checkbox" required>'+
-          '<span>'+esc(t("terms"))+' <a href="regulamin.html" target="_blank" rel="noopener">Regulamin</a> · <a href="polityka-prywatnosci.html" target="_blank" rel="noopener">Prywatność</a></span>'+
+          '<span>'+esc(t("terms"))+' <a href="/regulamin" target="_blank" rel="noopener">Regulamin</a> · <a href="/polityka-prywatnosci" target="_blank" rel="noopener">Prywatność</a></span>'+
         '</label>'+
         '<label class="szp-auth-check">'+
           '<input id="szpRegMarketing" type="checkbox">'+
-          '<span>'+esc(t("marketing"))+' <a href="mailing.html" target="_blank" rel="noopener">Mailing</a></span>'+
+          '<span>'+esc(t("marketing"))+' <a href="/mailing" target="_blank" rel="noopener">Mailing</a></span>'+
         '</label>'+
         '<button class="szp-auth-submit gold" id="szpAuthSubmit" type="submit">'+esc(t("submitRegister"))+'</button>';
 
@@ -824,7 +824,7 @@
     actions.innerHTML =
       '<button class="btn gold szp-home-btn gold" type="button" data-szp-auth-open="register">'+esc(t("register"))+'</button>'+
       '<button class="btn secondary szp-home-btn secondary" type="button" data-szp-auth-open="login">'+esc(t("login"))+'</button>'+
-      '<a class="btn secondary szp-home-btn secondary szp-auth-ranking" href="ranking.html">'+esc(t("ranking"))+'</a>';
+      '<a class="btn secondary szp-home-btn secondary szp-auth-ranking" href="/ranking">'+esc(t("ranking"))+'</a>';
 
     actions.querySelectorAll("[data-szp-auth-open]").forEach(function(btn){
       btn.addEventListener("click", function(e){

@@ -240,7 +240,7 @@ main{
   box-shadow:var(--shadow);
   padding:18px;
 }
-.card h2{
+.card h2,.card #rankingTitle{
   margin:0 0 6px;
   color:var(--ink);
   font-family:Oswald,system-ui,sans-serif;
@@ -835,7 +835,7 @@ svg{
       <div class="site-sub" id="siteSub"></div>
     </div>
     <div class="controls">
-      <a class="icon-btn" href="index.html" title="Szpilplac" aria-label="Wróć do Szpilplaca">
+      <a class="icon-btn" href="/" title="Szpilplac" aria-label="Wróć do Szpilplaca">
         <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L10 3l7 6.5V17a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5z"/><path d="M7 18v-6h6v6"/></svg>
       </a>
       <div class="lang-tog" role="group" aria-label="Język">
@@ -880,18 +880,18 @@ svg{
   </section>
 
   <section class="card">
-    <h2 id="rankingTitle"></h2>
+    <h1 id="rankingTitle">Ranking</h1>
     <p class="intro" id="rankingIntro"></p>
 
     <div class="tabs">
-      <button class="tab active" type="button" data-ranking="weekly" id="tabWeekly"></button>
-      <button class="tab" type="button" data-ranking="all" id="tabAll"></button>
+      <button class="tab active" type="button" data-ranking="weekly" id="tabWeekly">Tygodniowy</button>
+      <button class="tab" type="button" data-ranking="all" id="tabAll">Ogólny</button>
     </div>
 
     <div id="rankingList" class="rank-list"></div>
 
     <div class="actions">
-      <button class="btn secondary" type="button" id="refreshBtn"></button>
+      <button class="btn secondary" type="button" id="refreshBtn">Odśwież</button>
       <a class="btn gold" href="konto.html" id="rankingAccountAction"></a>
     </div>
   </section>
@@ -903,7 +903,7 @@ svg{
   <div class="footer-head">Szpilplac i Familock</div>
   <div class="footer-copy">Zajrzyj też do naszych miejsc i ważnych informacji.</div>
 
-  <a class="footer-news-btn" href="nowosci.html" aria-label="Zobacz nowości w Szpilplacu">
+  <a class="footer-news-btn" href="/nowosci" aria-label="Zobacz nowości w Szpilplacu">
     <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5V4.5A1.5 1.5 0 015.5 3h9A1.5 1.5 0 0116 4.5v11A1.5 1.5 0 0114.5 17h-9A1.5 1.5 0 014 15.5z"/><path d="M7 7h6M7 10h6M7 13h3"/></svg>
     Co nowego?
   </a>
@@ -912,7 +912,7 @@ svg{
     <a href="https://dylka.pl" target="_blank" rel="noopener" aria-label="Łukasz Dyłka">
       <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="6" r="3"/><path d="M4 18c.9-4 3-6 6-6s5.1 2 6 6"/></svg>
     </a>
-    <a href="https://www.familock.pl" target="_blank" rel="noopener" aria-label="Familock">
+    <a href="https://familock.pl" target="_blank" rel="noopener" aria-label="Familock">
       <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L10 3l7 6.5V17a1 1 0 01-1 1H4a1 1 0 01-1-1V9.5z"/><path d="M7 18v-6h6v6"/></svg>
     </a>
     <a href="https://www.facebook.com/escaperoomfamilock" target="_blank" rel="noopener" aria-label="Fanpage">
@@ -927,16 +927,16 @@ svg{
   </div>
 
   <div class="footer-legal" data-footer-legal="v100">
-    <a href="regulamin.html" id="footerTerms">Regulamin</a>
+    <a href="/regulamin" id="footerTerms">Regulamin</a>
     <span>·</span>
-    <a href="polityka-prywatnosci.html" id="footerPrivacy">Prywatność</a>
+    <a href="/polityka-prywatnosci" id="footerPrivacy">Prywatność</a>
     <span>·</span>
-    <a href="cookies.html" id="footerCookies">Cookies</a>
+    <a href="/cookies" id="footerCookies">Cookies</a>
     <span>·</span>
-    <a href="mailing.html" id="footerMailing">Mailing</a>
+    <a href="/mailing" id="footerMailing">Mailing</a>
   </div>
 </footer>
-<div class="cookie-banner" id="cookieBanner" hidden><div class="cookie-banner__text"><strong>Cookies w Szpilplacu</strong><p>Używamy niezbędnych plików cookies, żeby strona działała poprawnie. Za Twoją zgodą możemy też zapisać pozostałe ustawienia opisane w polityce cookies.</p><a href="cookies.html">Zobacz szczegóły</a></div><div class="cookie-banner__actions"><button type="button" class="cookie-btn cookie-btn--ghost" id="cookieRequiredBtn">Akceptuję tylko wymagane</button><button type="button" class="cookie-btn cookie-btn--solid" id="cookieAllBtn">Akceptuję wszystkie</button></div></div>
+<div class="cookie-banner" id="cookieBanner" hidden><div class="cookie-banner__text"><strong>Cookies w Szpilplacu</strong><p>Używamy niezbędnych plików cookies, żeby strona działała poprawnie. Za Twoją zgodą możemy też zapisać pozostałe ustawienia opisane w polityce cookies.</p><a href="/cookies">Zobacz szczegóły</a></div><div class="cookie-banner__actions"><button type="button" class="cookie-btn cookie-btn--ghost" id="cookieRequiredBtn">Akceptuję tylko wymagane</button><button type="button" class="cookie-btn cookie-btn--solid" id="cookieAllBtn">Akceptuję wszystkie</button></div></div>
 
 <script>
 "use strict";
@@ -1482,7 +1482,7 @@ boot();
         '</div>'+
         '<div class="player-menu-actions">'+
           '<a href="konto.html" role="menuitem">Moje konto<span>→</span></a>'+
-          '<a href="index.html" role="menuitem">Zagraj<span>→</span></a>'+
+          '<a href="/" role="menuitem">Zagraj<span>→</span></a>'+
           '<button type="button" class="danger" role="menuitem" data-menu-logout>Wyloguj<span>×</span></button>'+
         '</div>';
 
@@ -1513,7 +1513,7 @@ boot();
         '<a class="gold" href="konto.html" role="menuitem">Zaloguj się<span>→</span></a>'+
         '<a href="konto.html" role="menuitem">Załóż konto<span>→</span></a>'+
         '<a href="konto.html" role="menuitem">Reset hasła<span>→</span></a>'+
-        '<a href="index.html" role="menuitem">Zagraj<span>→</span></a>'+
+        '<a href="/" role="menuitem">Zagraj<span>→</span></a>'+
       '</div>';
   }
 

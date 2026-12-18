@@ -717,7 +717,7 @@
         '</div>'+
         '<div class="szp-player-actions">'+
           '<a class="szp-home-btn" href="konto.html">'+esc(txt("Mój profil","Mōj profil"))+'</a>'+
-          '<a class="szp-home-btn secondary" href="ranking.html">'+esc(txt("Ranking","Ranking"))+'</a>'+
+          '<a class="szp-home-btn secondary" href="/ranking">'+esc(txt("Ranking","Ranking"))+'</a>'+
         '</div>';
       return;
     }
@@ -733,7 +733,7 @@
       '</div>'+
       '<div class="szp-player-actions">'+
         '<a class="szp-home-btn gold" href="konto.html">'+esc(txt("Załóż konto","Założ kōnto"))+'</a>'+
-        '<a class="szp-home-btn secondary" href="ranking.html">'+esc(txt("Ranking","Ranking"))+'</a>'+
+        '<a class="szp-home-btn secondary" href="/ranking">'+esc(txt("Ranking","Ranking"))+'</a>'+
       '</div>';
   }
 
